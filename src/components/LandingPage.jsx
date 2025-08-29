@@ -2,6 +2,7 @@ import React from 'react';
 import { ArrowRight, LogIn } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 import Benefits from './Benefits';
+import logo from '../assets/logo.png';
 
 const LandingPage = () => {
   const navigate = useNavigate();
@@ -82,11 +83,11 @@ const LandingPage = () => {
         {/* Main Content Container */}
         <div className="relative z-10 p-6 md:p-12">
           {/* Navigation */}
-          <nav className="flex justify-between items-center mb-24">
-            <div className="text-3xl font-bold">
-              <span className="bg-gradient-to-r from-purple-400 to-cyan-400 bg-clip-text text-transparent">
-                Loom
-              </span>
+          <nav className="flex justify-between items-center mb-16">
+            <div className="text-3xl font-bold ">
+              <div className="">
+                <img src={logo} alt="Loom Logo" className="w-82 h-52 inline-block" />
+              </div>
             </div>
             <button
               onClick={() => navigate('/login')}
