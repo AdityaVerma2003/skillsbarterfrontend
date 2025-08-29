@@ -83,7 +83,7 @@ const SkillSelection = ({ formData, setFormData }) => {
   // --- UI
   if (step === "skills") {
     return (
-      <div className="min-h-screen bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900 flex flex-col items-center px-6 py-10">
+      <div className="min-h-screen bg-black flex flex-col items-center px-6 py-10">
         <div className="relative w-full max-w-2xl text-center mb-8">
           <button
             onClick={() => navigate("/register")}
@@ -163,7 +163,7 @@ const SkillSelection = ({ formData, setFormData }) => {
 
   // Interests step
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900 flex flex-col items-center px-6 py-10">
+    <div className="min-h-screen bg-black flex flex-col items-center px-6 py-10">
       <div className="relative w-full max-w-2xl text-center mb-8">
         <button
           onClick={handleGoBack}
